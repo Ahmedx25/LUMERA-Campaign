@@ -1,15 +1,15 @@
-# 📊 LUMERA — Business Intelligence & Performance Dashboard
+#  LUMERA — Business Intelligence & Performance Dashboard
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Data Analytics](https://img.shields.io/badge/Data_Analytics-2C2C32?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
-## 📌 Project Overview
-**LUMERA** is a comprehensive, multi-page Business Intelligence solution designed and developed by **Ahmed Abdel Fattah**. It provides decision-makers with a 360-degree view of business performance across sales, profit margins, marketing campaign ROI, customer demographics, and target attainment.
+##  Project Overview
+**LUMERA** is a comprehensive, multi-page Business Intelligence solution . It provides decision-makers with a 360-degree view of business performance across sales, profit margins, marketing campaign ROI, customer demographics, and target attainment.
 
 ---
 
-## 📑 Dashboard Pages & Breakdown
+##  Dashboard Pages & Breakdown
 
 ### 1. Executive Overview
 A high-level summary of overall sales and profit performance.
@@ -51,7 +51,7 @@ Evaluates actual revenue performance against set targets across different busine
 
 ---
 
-## 💡 Key Business Insights & Strategic Impact
+##  Key Business Insights & Strategic Impact
 
 ### 1. Revenue & Target Gap Analysis
 * **Insight:** The business achieved **95.4%** of its annual revenue target (**527K** actual vs. **552K** target), leaving a manageable **-25K variance**, while maintaining a strong **36.9% Gross Margin**.
@@ -71,7 +71,7 @@ Evaluates actual revenue performance against set targets across different busine
 
 ---
 
-## 🛠️ Tools & Techniques Used
+##  Tools & Techniques Used
 * **Power BI Desktop:** Star-schema data modeling, custom dark-mode UI/UX layout, and interactive page navigation.
 * **DAX (Data Analysis Expressions):** Dynamic KPIs, variance calculations, CTR %, Gross Margin %, and Target Attainment %.
 * **Data Visualization:** Custom tooltips, conditional formatting, geospatial mapping, and multi-page filtering.
